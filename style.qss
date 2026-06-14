@@ -1,0 +1,57 @@
+/* 全局主窗口背景 */
+QMainWindow
+{
+    background-color: #121212;
+}
+
+/* 所有的分组框 (GroupBox) 统一样式 */
+QGroupBox
+{
+    color: #00ff00;
+    font-weight: bold;
+    border: 1px solid #333;
+    margin-top: 10px;
+}
+
+QGroupBox::title
+{
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 3px;
+}
+
+/* 实时系统日志列表 */
+QListWidget#systemLogWidget
+{
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    font-family: Consolas;
+    border: none;
+}
+
+/* 历史告警数据库表格 */
+QTableView#tableView
+{
+    background-color: #1e1e1e;
+    color: #ff5555;
+    gridline-color: #333;
+    border: none;
+    font-family: Consolas;
+}
+
+/* 数据库表格的表头 */
+QTableView#tableView QHeaderView::section
+{    background-color: #333;
+    color: white;
+    border: 1px solid #111;
+}
+
+/* 视频监控框 - 通过对象名精准匹配 */
+QLabel#monitorLeftUpon, QLabel#monitorRightUpon, QLabel#monitorLeftDown, QLabel#monitorRightDown
+{
+    background-color: #000000;
+    color: #55ff55;
+    font-size: 20px;
+    font-family: Consolas;
+    border: 2px solid #333;
+}
